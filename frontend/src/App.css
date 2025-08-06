@@ -1,0 +1,45 @@
+.App {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.loading-spinner {
+  border: 4px solid #f3f4f6;
+  border-top: 4px solid #3b82f6;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+.seat-card {
+  @apply border-2 rounded-lg p-4 cursor-pointer transition-all duration-200;
+}
+
+.seat-available {
+  @apply border-green-300 bg-green-50 hover:border-green-400 hover:bg-green-100;
+}
+
+.seat-occupied {
+  @apply border-red-300 bg-red-50 cursor-not-allowed;
+}
+
+.seat-selected {
+  @apply border-blue-500 bg-blue-100;
+}
+
+.reservation-card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-4 hover:shadow-md transition-shadow duration-200;
+}
